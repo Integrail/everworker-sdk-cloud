@@ -68,5 +68,3 @@ jobs:
       - name: Publish to npm
         if: env.TAG_EXISTS == 'false'
         run: npm publish
-        # env:
-        #   NODE_AUTH_TOKEN: ${{ steps.dotenv.outputs.NPM_TOKEN }}
