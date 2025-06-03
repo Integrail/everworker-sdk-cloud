@@ -16,3 +16,5 @@ export class IntegrailCloudApi extends BaseApi {
   public readonly category: CloudCategoryApi = new CloudCategoryApi(this.options);
   public readonly memory: CloudMemoryApi = new CloudMemoryApi(this.options);
 }
+
+export const EverworkerCloudApi = IntegrailCloudApi;

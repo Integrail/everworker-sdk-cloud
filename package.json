@@ -1,5 +1,5 @@
 {
-  "name": "integrail-sdk-cloud",
+  "name": "everworker-sdk-cloud",
   "type": "commonjs",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -31,12 +31,12 @@
     },
     "./api": {
       "require": {
-        "default": "./dist/api/integrail.api.js",
-        "types": "./dist/api/integrail.api.d.ts"
+        "default": "./dist/api/everworker.api.js",
+        "types": "./dist/api/everworker.api.d.ts"
       },
       "import": {
-        "default": "./dist/api/integrail.api.mjs",
-        "types": "./dist/api/integrail.api.d.ts"
+        "default": "./dist/api/everworker.api.mjs",
+        "types": "./dist/api/everworker.api.d.ts"
       }
     },
     "./prelude": {

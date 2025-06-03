@@ -1,15 +1,15 @@
-# Integrail SDK
+# Everworker SDK
 
 ## Usage
 
-Below is an example of how to initialize the `IntegrailCloudApi` and use streaming versions of its `agent.execute` and `agent.executeMultipart` methods.
+Below is an example of how to initialize the `EverworkerCloudApi` and use streaming versions of its `agent.execute` and `agent.executeMultipart` methods.
 
-### Initializing IntegrailCloudApi
+### Initializing EverworkerCloudApi
 
 ```typescript
-import { IntegrailCloudApi } from "integrail-sdk-cloud";
+import { EverworkerCloudApi } from "everworker-sdk-cloud";
 
-const cloudApi = new IntegrailCloudApi({
+const cloudApi = new EverworkerCloudApi({
   apiToken: "...",
 });
 ```
